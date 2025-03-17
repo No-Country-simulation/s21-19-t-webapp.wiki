@@ -6,7 +6,7 @@ Bienvenido a la documentación oficial de **Urbia**. Aquí encontrarás informac
 
 | Archivo | Descripción |
 |---------|------------|
-| [`README.md`](.blob/main/README.md) | Introducción y estructura de la documentación. |
+| [`README.md`](.main/README.md) | Introducción y estructura de la documentación. |
 | [`USER_STORIES.md`](./USER_STORIES.md) | Documentación de las **User Stories**. |
 | [`MVP_PLAN.md`](./MVP_PLAN.md) | Planificación del **MVP** y cronograma de sprints. |
 | [`API_REFERENCE.md`](./API_REFERENCE.md) | Documentación de los **endpoints de la API**. |
@@ -22,4 +22,4 @@ Bienvenido a la documentación oficial de **Urbia**. Aquí encontrarás informac
 3. **Mantente actualizado**: La documentación se actualiza en cada sprint.
 
 ---
-🔗 Para más información, revisa cada archivo en la carpeta **[Carpeta Drive](https://drive.google.com/drive/folders/1YTNDdEm4klyz4-dyUw4Bq6Y8OqVfII1V?usp=sharing)**. ¡Feliz desarrollo! 🚀
+🔗 Para más información, revisa cada archivo en la **[Carpeta Drive](https://drive.google.com/drive/folders/1YTNDdEm4klyz4-dyUw4Bq6Y8OqVfII1V?usp=sharing)**. ¡Feliz desarrollo! 🚀
