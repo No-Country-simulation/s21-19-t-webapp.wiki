@@ -6,7 +6,7 @@ Bienvenido a la documentación oficial de **Urbia**. Aquí encontrarás informac
 
 | Archivo | Descripción |
 |---------|------------|
-| [`README.md`](.main/README.md) | Introducción y estructura de la documentación. |
+| [`README.md`](https://github.com/No-Country-simulation/s21-19-t-webapp/blob/main/README.md) | Introducción y estructura de la documentación. |
 | [`USER_STORIES.md`](./USER_STORIES.md) | Documentación de las **User Stories**. |
 | [`MVP_PLAN.md`](./MVP_PLAN.md) | Planificación del **MVP** y cronograma de sprints. |
 | [`API_REFERENCE.md`](./API_REFERENCE.md) | Documentación de los **endpoints de la API**. |
