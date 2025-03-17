@@ -14,7 +14,7 @@ Este documento describe la estrategia de diseño UX/UI para "Urbia", asegurando 
 ---
 
 ## 🎨 Herramientas y Tecnologías UX/UI
-- **Diseño:** [Figma](https://www.figma.com/design/NoP3UTmNAwFsjzckY82wNS/equipo-s21-19-t-webapp?node-id=21-2&m=dev&t=pePo41v8GhgxSpeN-1)
+- **Diseño:** [Figma](https://www.figma.com/design/NoP3UTmNAwFsjzckY82wNS/equipo-s21-19-t-webapp?node-id=249-48&t=pePo41v8GhgxSpeN-0)
 - **Mapas:** OpenStreetMap / Leaflet
 - **Iconografía:** Lucide Icons
 - **Guías de Accesibilidad:** WCAG 2.1
